@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["local>ARKlab/renovate-config", ":pinAllExceptPeerDependencies"]
+  "extends": ["local>ARKlab/renovate-config", ":pinAllExceptPeerDependencies"],
+  "packageRules": [
+    {
+      "description": "cypress 16.4.0 breaks service worker registration (MSW), so e2e never reaches appReady",
+      "matchPackageNames": ["cypress"],
+      "allowedVersions": "!/^16\\.4\\.0$/"
+    }
+  ]
 }
