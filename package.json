@@ -131,11 +131,11 @@
     "@cypress/request": {
       "uuid": "14.0.3"
     },
-    "glob": "15.0.0",
+    "glob": "15.0.2",
     "istanbul-lib-processinfo": {
       "uuid": "14.0.3"
     },
-    "simple-git": "4.2.0",
+    "simple-git": "4.2.1",
     "vite": "8.4.1",
     "workbox-build": {
       "source-map": "0.8.0"
