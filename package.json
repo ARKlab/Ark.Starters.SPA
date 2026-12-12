@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@auth0/auth0-spa-js": "2.31.0",
-    "@azure/msal-browser": "5.31.0",
+    "@azure/msal-browser": "5.31.1",
     "@chakra-ui/react": "3.38.0",
     "@dnd-kit/core": "6.3.1",
     "@dnd-kit/sortable": "10.0.0",
@@ -65,7 +65,7 @@
     "next-themes": "0.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-error-boundary": "6.1.6",
+    "react-error-boundary": "6.1.7",
     "react-hook-form": "7.93.0",
     "react-i18next": "18.0.3",
     "react-icons": "5.7.0",
@@ -99,23 +99,23 @@
     "concurrently": "10.1.0",
     "cross-env": "10.1.0",
     "cross-fetch": "4.1.0",
-    "cypress": "16.5.0",
+    "cypress": "16.5.1",
     "cypress-localstorage-commands": "2.3.1",
     "cypress-real-events": "1.15.1",
     "cypress-wait-until": "3.0.2",
     "dotenv": "18.0.10",
     "esbuild": "0.28.2",
     "jiti": "2.7.0",
-    "msw": "3.0.9",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "msw": "3.0.10",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "rollup-plugin-visualizer": "7.3.0",
     "sharp": "0.35.6",
     "svgo": "4.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "unplugin-info": "1.4.0",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vite-plugin-image-optimizer": "2.0.3",
     "vite-plugin-istanbul": "9.0.1",
     "vite-plugin-oxlint": "2.2.1",
@@ -131,12 +131,12 @@
     "@cypress/request": {
       "uuid": "14.0.3"
     },
-    "glob": "15.0.2",
+    "glob": "15.0.3",
     "istanbul-lib-processinfo": {
       "uuid": "14.0.3"
     },
-    "simple-git": "4.2.1",
-    "vite": "8.4.1",
+    "simple-git": "4.3.0",
+    "vite": "8.4.2",
     "workbox-build": {
       "source-map": "0.8.0"
     }
