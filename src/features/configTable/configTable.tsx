@@ -21,7 +21,7 @@ const configTableSchema = z.object({
           .min(3)
           .max(10)
           .refine(x => !x.endsWith("Kail"), {
-            message: "Kail is not allowed",
+            error: "Kail is not allowed",
           }),
         surName: z.string().min(1),
         employed: z.boolean(),

@@ -22,14 +22,14 @@ const yearValidator = z.string().refine(
     const year = Number(value)
     return year > 1900 && year < 2022
   },
-  { message: "Year must be between 1900 and 2022" },
+  { error: "Year must be between 1900 and 2022" },
 )
 const ratingValidator = z.string().refine(
   value => {
     const rating = Number(value)
     return rating > 0 && rating < 10
   },
-  { message: "Rating must be from 0 to 10" },
+  { error: "Rating must be from 0 to 10" },
 )
 
 function VideoGamesForm() {
