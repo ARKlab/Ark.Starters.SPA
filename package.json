@@ -93,7 +93,7 @@
     "@types/react-dom": "19.3.0",
     "@typescript/native": "npm:typescript@7.1.2",
     "@vite-pwa/assets-generator": "2.0.0",
-    "@vitejs/plugin-legacy": "8.2.5",
+    "@vitejs/plugin-legacy": "8.2.6",
     "@vitejs/plugin-react": "6.3.1",
     "babel-plugin-react-compiler": "1.0.0",
     "concurrently": "10.1.0",
@@ -115,7 +115,7 @@
     "svgo": "4.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "unplugin-info": "1.4.0",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "vite-plugin-image-optimizer": "2.0.3",
     "vite-plugin-istanbul": "9.0.1",
     "vite-plugin-oxlint": "2.2.1",
@@ -136,7 +136,7 @@
       "uuid": "14.0.3"
     },
     "simple-git": "4.3.0",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "workbox-build": {
       "source-map": "0.8.0"
     }
